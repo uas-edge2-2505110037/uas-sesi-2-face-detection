@@ -1,0 +1,13 @@
+.env
+*.env
+.htpasswd
+*.crt
+*.key
+*.pem
+*.db
+*.db-wal
+*.db-shm
+data/
+__pycache__/
+*.pyc
+.DS_Store
